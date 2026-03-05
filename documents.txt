@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming industries worldwide.
+Machine Learning allows systems to learn from data.
+Deep Learning is a subset of Machine Learning.
+Python is widely used for AI and data science.
+Natural Language Processing helps machines understand text.
